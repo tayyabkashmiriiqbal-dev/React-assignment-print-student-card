@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "deploy":"surge ./dist tayyab-first.surge.sh",
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview"
